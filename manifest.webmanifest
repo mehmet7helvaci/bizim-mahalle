@@ -1,0 +1,19 @@
+{
+  "name": "Bizim Mahalle — Yaşayan Kültür ve İmece",
+  "short_name": "Bizim Mahalle",
+  "description": "Komşuluk, yerel kültür ve dayanışmayı canlandıran yaşayan mahalle PWA uygulaması.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FAF8F5",
+  "theme_color": "#D95D39",
+  "lang": "tr",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
